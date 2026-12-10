@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **3/365** projects published
+`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **4/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 5 | 2026-12-10 | [banner_grabber](./banner_grabber) | Grab the service banner from an open port. |
 | 3 | 2026-12-08 | [tcp_port_scanner](./tcp_port_scanner) | Pure-bash TCP port scanner using /dev/tcp (no nmap needed). |
 | 2 | 2026-12-07 | [snake_game](./snake_game) | A tiny terminal snake game. Eat the * to grow; don't hit walls or yourself. |
 | 1 | 2026-12-06 | [hello_world](./hello_world) | The classic first script, with your name. |
