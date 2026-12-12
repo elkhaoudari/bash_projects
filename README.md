@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **6/365** projects published
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **7/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 7 | 2026-12-12 | [http_header_inspector](./http_header_inspector) | Fetch a URL and check for missing security headers. |
 | 6 | 2026-12-11 | [host_discovery_arp](./host_discovery_arp) | List live hosts on your local LAN via the ARP table. |
 | 5 | 2026-12-10 | [banner_grabber](./banner_grabber) | Grab the service banner from an open port. |
 | 4 | 2026-12-09 | [ping_sweep](./ping_sweep) | Find live hosts on a /24 subnet. |
