@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **9/365** projects published
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **10/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 10 | 2026-12-15 | [dir_bruteforce](./dir_bruteforce) | Directory brute-forcer using curl and a wordlist. |
 | 9 | 2026-12-14 | [robots_sitemap_check](./robots_sitemap_check) | Fetch robots.txt and sitemap.xml for recon. |
 | 8 | 2026-12-13 | [http_methods_check](./http_methods_check) | Check which HTTP methods a server allows. |
 | 7 | 2026-12-12 | [http_header_inspector](./http_header_inspector) | Fetch a URL and check for missing security headers. |
