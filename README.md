@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **11/365** projects published
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **12/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 12 | 2026-12-17 | [url_fuzzer](./url_fuzzer) | Fuzz a URL where FUZZ is replaced by each wordlist entry. |
 | 11 | 2026-12-16 | [subdomain_enum](./subdomain_enum) | Resolve subdomains from a wordlist against a domain. |
 | 10 | 2026-12-15 | [dir_bruteforce](./dir_bruteforce) | Directory brute-forcer using curl and a wordlist. |
 | 9 | 2026-12-14 | [robots_sitemap_check](./robots_sitemap_check) | Fetch robots.txt and sitemap.xml for recon. |
