@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **13/365** projects published
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **14/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 14 | 2026-12-19 | [ssl_cert_info](./ssl_cert_info) | Show a server's TLS certificate details and expiry. |
 | 13 | 2026-12-18 | [whois_lookup](./whois_lookup) | Quick WHOIS summary for a domain. |
 | 12 | 2026-12-17 | [url_fuzzer](./url_fuzzer) | Fuzz a URL where FUZZ is replaced by each wordlist entry. |
 | 11 | 2026-12-16 | [subdomain_enum](./subdomain_enum) | Resolve subdomains from a wordlist against a domain. |
