@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **15/365** projects published
+`█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **16/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 16 | 2026-12-21 | [hash_identifier](./hash_identifier) | Guess a hash type from its length and characters. |
 | 15 | 2026-12-20 | [cert_expiry_monitor](./cert_expiry_monitor) | Warn if any of your domains' certs expire within N days. |
 | 14 | 2026-12-19 | [ssl_cert_info](./ssl_cert_info) | Show a server's TLS certificate details and expiry. |
 | 13 | 2026-12-18 | [whois_lookup](./whois_lookup) | Quick WHOIS summary for a domain. |
