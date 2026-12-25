@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **19/365** projects published
+`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **20/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 20 | 2026-12-25 | [xor_bruteforce](./xor_bruteforce) | Single-byte XOR brute force (CTF crypto). |
 | 19 | 2026-12-24 | [caesar_bruteforce](./caesar_bruteforce) | Try all 25 Caesar shifts on a ciphertext (CTF crypto). |
 | 18 | 2026-12-23 | [zip_password_cracker](./zip_password_cracker) | Dictionary attack on a password-protected zip (CTF). |
 | 17 | 2026-12-22 | [hash_cracker](./hash_cracker) | Dictionary attack on an unsalted MD5/SHA hash (CTF). |
