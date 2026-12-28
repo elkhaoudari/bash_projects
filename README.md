@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **22/365** projects published
+`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **23/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 23 | 2026-12-28 | [flag_finder](./flag_finder) | Recursively search files for CTF flag patterns. |
 | 22 | 2026-12-27 | [jwt_decoder](./jwt_decoder) | Decode the header and payload of a JWT (no verify). |
 | 21 | 2026-12-26 | [multi_decoder](./multi_decoder) | Try base64/base32/hex/rot13 decodes on a blob (CTF). |
 | 20 | 2026-12-25 | [xor_bruteforce](./xor_bruteforce) | Single-byte XOR brute force (CTF crypto). |
