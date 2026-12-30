@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **24/365** projects published
+`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **25/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 25 | 2026-12-30 | [string_extractor](./string_extractor) | Pull URLs, emails and base64 blobs out of a file. |
 | 24 | 2026-12-29 | [ctf_file_recon](./ctf_file_recon) | Run file, strings, exiftool and binwalk on a challenge file. |
 | 23 | 2026-12-28 | [flag_finder](./flag_finder) | Recursively search files for CTF flag patterns. |
 | 22 | 2026-12-27 | [jwt_decoder](./jwt_decoder) | Decode the header and payload of a JWT (no verify). |
