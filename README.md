@@ -2,7 +2,7 @@
 
 **365 days of Bash** — one small Bash project pushed every day, from 2026-12-06 to 2027-12-05.
 
-`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **27/365** projects published
+`██░░░░░░░░░░░░░░░░░░░░░░░░░░░░` **28/365** projects published
 
 Each folder is a self-contained project with its own `README.md` and script.
 
@@ -16,6 +16,7 @@ chmod +x *.sh
 
 | Day | Date | Project | Description |
 |---|---|---|---|
+| 28 | 2027-01-02 | [reverse_shell_generator](./reverse_shell_generator) | Print reverse-shell one-liners for your IP/port (pentest cheat sheet). |
 | 27 | 2027-01-01 | [cewl_lite](./cewl_lite) | Build a wordlist from the words on a web page. |
 | 26 | 2026-12-31 | [wordlist_mutator](./wordlist_mutator) | Generate common password mutations from base words (CTF). |
 | 25 | 2026-12-30 | [string_extractor](./string_extractor) | Pull URLs, emails and base64 blobs out of a file. |
